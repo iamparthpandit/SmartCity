@@ -1,4 +1,4 @@
-Team Members Name :- Parth Pandit
-                    Bhushah Desai
-                    Priyanka Sharma 
-                    Khushi Singh
+Team Members Name :- Parth Panditt
+                     Bhushah Desai
+                     Priyanka Sharma 
+                     Khushi Singh
